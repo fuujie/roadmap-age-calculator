@@ -1,0 +1,50 @@
+html, body {
+    padding: 0;
+    margin: 0;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #020024;
+    background: linear-gradient(0deg, rgba(2, 0, 36, 1) 10%, rgba(121, 9, 86, 1) 50%, rgba(255, 161, 242, 1) 100%);
+}
+.inimain {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 100px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+.inimain h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.inimain form {
+    display: flex;
+    flex-direction: column;
+}
+.inimain form .form-group {
+    margin-bottom: 10px;
+}
+.inimain form .form-group label {
+    color: white;
+    margin-bottom: 5px;
+}
+.inimain form .form-group input {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+.preview {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    color: white;
+    font-weight: bold;
+}
